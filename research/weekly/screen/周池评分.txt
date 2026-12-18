@@ -1,0 +1,6 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+{兼容旧名称 ZC50。先安装主目录的 BYPF。}
+入池:BYPF.PASS,NODRAW;
+评分:BYPF.SCORE,NODRAW;
+排序:BYPF.RANKKEY,NODRAW;
+优选:BYPF.PREFER,NODRAW;
